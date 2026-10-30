@@ -6,3 +6,7 @@
 
 
 An experimental workspace for training variational autoencoders on Pokémon images, refining decoders with adversarial fine-tuning, and sampling generated artwork.
+
+## License
+
+[MIT License](LICENSE).

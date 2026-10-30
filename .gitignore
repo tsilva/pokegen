@@ -8,3 +8,5 @@ __pycache__/
 *.pyc
 .DS_Store
 .venv/
+/INBOX.md
+/.local/repo-inbox/
