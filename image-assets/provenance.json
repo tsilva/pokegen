@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "profiles": [
+    "web"
+  ],
+  "sources": [
+    {
+      "path": "image-assets/sources/logo-source.png",
+      "sha256": "8b01808cab0fe5f7098396ea4654592022b74f0043140400468c2f6e76e65bd4",
+      "evidence": "Native Codex ImageGen output for Sprite Foundry"
+    },
+    {
+      "path": "image-assets/sources/icon-source.png",
+      "sha256": "c0a6f2d0d6f2275f345070faa7936538914945f8b65e9cc72b4c2134e57191e5",
+      "evidence": "Native Codex ImageGen output for Sprite Foundry"
+    }
+  ],
+  "exports": [
+    {
+      "role": "readme-logo",
+      "path": "logo.png",
+      "sha256": "2df55e207ae982687f7175b5e8fd076c115d9dbc59a6bcb691ae4d997e4d076d",
+      "source": "image-assets/sources/logo-source.png"
+    },
+    {
+      "role": "favicon",
+      "path": "image-assets/web-seo/favicon/favicon.ico",
+      "sha256": "1408bb624a2d879be4d3434ea2e1010015e6845a22b1d53969c1d02825643268",
+      "source": "image-assets/sources/icon-source.png"
+    },
+    {
+      "role": "social-preview",
+      "path": "image-assets/web-seo/og-image-1200x630.png",
+      "sha256": "52c3996484764d1183c1425d1d9f2677bd9d249d48e93b3a1022ca1392e04ce9",
+      "source": "image-assets/sources/logo-source.png"
+    }
+  ]
+}
