@@ -6,8 +6,21 @@
   <!-- repo-tagline:end -->
 </p>
 
+Pokegen is an experimental workspace for training variational autoencoders on Pokémon artwork, fine-tuning the decoder and sampling new images.
 
-An experimental workspace for training variational autoencoders on Pokémon images, refining decoders with adversarial fine-tuning, and sampling generated artwork.
+## Explore the dataset
+
+With Python 3, run this from the checkout root.
+
+```sh
+python3 serve.py --no-open
+```
+
+Open the printed local URL. Select a generation or choose **Random** to inspect an entry in the Pokédex. Stop the server with Ctrl+C.
+
+The checkout includes [species metadata](data/metadata.json). Artwork and sprites need a separate [dataset download](download_dataset.py). The browser can show metadata before those images are available.
+
+For the training pipeline, see [VAE training](train_vae.py), [adversarial fine-tuning](finetune_gan.py) and [sampling](sample.py).
 
 ## License
 
