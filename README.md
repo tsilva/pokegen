@@ -6,6 +6,11 @@
   <!-- repo-tagline:end -->
 </p>
 
+<p align="center">
+  <a href="https://github.com/tsilva/pokegen/blob/main/README.md#explore-the-dataset"><img src="https://img.shields.io/badge/Python-3-blue" alt="Python 3" /></a>
+  <a href="https://github.com/tsilva/pokegen/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue" alt="MIT license" /></a>
+</p>
+
 Pokegen is an experimental workspace for training variational autoencoders on Pokémon artwork, fine-tuning the decoder and sampling new images.
 
 ## Explore the dataset
